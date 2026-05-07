@@ -1,0 +1,43 @@
+[project]
+name = "datasette-auth-tailscale"
+version = "0.1"
+description = "Configure access to a Datasette instance with Tailscale"
+readme = "README.md"
+authors = [{name = "Alex Garcia"}]
+license = "Apache-2.0"
+classifiers=[
+    "Framework :: Datasette"
+]
+requires-python = ">=3.10"
+dependencies = [
+    "datasette>=1.0a26",
+    "pydantic>=2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+
+[project.urls]
+Homepage = "https://github.com/datasette/datasette-auth-tailscale"
+Changelog = "https://github.com/datasette/datasette-auth-tailscale/releases"
+Issues = "https://github.com/datasette/datasette-auth-tailscale/issues"
+CI = "https://github.com/datasette/datasette-auth-tailscale/actions"
+
+[project.entry-points.datasette]
+auth_tailscale = "datasette_auth_tailscale"
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.setuptools.package-data]
+datasette_auth_tailscale = ["static/*", "templates/*"]
+
