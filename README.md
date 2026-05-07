@@ -7,6 +7,9 @@
 
 Configure access to a Datasette instance with Tailscale
 
+> [!WARNING]
+> This is pre-alpha software that has not been thoroughly tested or reviewed yet!
+
 ## Installation
 
 Install this plugin in the same environment as Datasette.
