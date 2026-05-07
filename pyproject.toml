@@ -1,6 +1,6 @@
 [project]
 name = "datasette-auth-tailscale"
-version = "0.1"
+version = "0.0.1a1"
 description = "Configure access to a Datasette instance with Tailscale"
 readme = "README.md"
 authors = [{name = "Alex Garcia"}]
